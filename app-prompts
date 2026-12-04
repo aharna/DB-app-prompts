@@ -1,0 +1,577 @@
+# DronaHQ MCP: Ops App Prompt Pack
+
+10 APP CONCEPTS · 15 COPY-PASTE PROMPTS · DEMO-READY
+
+A practical prompt collection for showcasing how DronaHQ MCP enables AI coding tools to generate, connect, automate, analyze, and extend enterprise operations applications.
+
+## 1. App Concepts for the MCP Showcase
+
+### 1.1 Existing Concepts
+
+#### 1. AI CRM & Sales Operations Hub
+
+Build a CRM with accounts, contacts, opportunities, sales stages, and revenue analytics.
+
+Demo moments:
+
+- Generate a pipeline dashboard from a natural-language prompt.
+- Add a new deal form with field validation.
+- Ask for deals that have been inactive for 14 days.
+- Add a client detail screen with related activity history.
+
+#### 2. IT Asset & Employee Onboarding Portal
+
+Manage employee onboarding, laptop allocation, software licenses, approvals, and asset returns.
+
+Demo moments:
+
+- Create an onboarding app from a prompt.
+- Bind employee forms to asset and user records.
+- Add an approval step for high-value assets.
+- Show available devices and overdue returns.
+
+#### 3. Customer Success & Escalation Center
+
+Track customer issues, account health, support history, renewals, and at-risk accounts.
+
+Demo moments:
+
+- Create a customer 360-degree view.
+- Retrieve customer information from multiple data sources.
+- Build an escalation queue and account health indicators.
+- Add a new risk flag or metric through a follow-up prompt.
+
+#### 4. Project Delivery & Resource Management
+
+Help a technology services company track projects, team capacity, task assignments, delivery dates, and billable utilization.
+
+Demo moments:
+
+- Generate a project portfolio and resource dashboard.
+- Create task assignments and progress tracking.
+- Identify overloaded engineers and delayed projects.
+- Add utilization calculations and filters.
+
+### 1.2 Additional Concepts to Add
+
+#### 5. Procurement & Vendor Management Hub
+
+Manage vendor onboarding, purchase requests, quotations, purchase orders, and vendor performance.
+
+Demo moments:
+
+- Generate a vendor directory with contact and compliance information.
+- Create a purchase requisition form with budget validation.
+- Add multi-level approval based on purchase value.
+- Compare vendor quotations and track pending purchase orders.
+
+#### 6. Inventory & Warehouse Operations
+
+Track stock levels, warehouse locations, goods received, stock transfers, and reorder requirements.
+
+Demo moments:
+
+- Create an inventory dashboard with stock availability.
+- Search for products by SKU, warehouse, or category.
+- Flag low-stock products and generate reorder requests.
+- Track stock movement and inventory discrepancies.
+
+#### 7. Finance & Expense Approval Center
+
+Manage employee expenses, reimbursements, department budgets, invoices, and approval workflows.
+
+Demo moments:
+
+- Generate an expense submission and tracking application.
+- Add receipt uploads and expense category validation.
+- Route expenses to managers based on approval limits.
+- Create a dashboard showing pending reimbursements and budget utilization.
+
+#### 8. Field Service & Inspection Management
+
+Manage field visits, technician assignments, equipment inspections, checklists, and service reports.
+
+Demo moments:
+
+- Generate a field inspection application with mobile-friendly forms.
+- Assign technicians based on location and availability.
+- Capture inspection photos and issue severity.
+- Create an exception queue for failed inspections.
+
+#### 9. Order Management & Fulfilment Portal
+
+Track customer orders, payment status, fulfilment, delivery, returns, and cancellations.
+
+Demo moments:
+
+- Build an order management dashboard.
+- Search orders by customer, order ID, or fulfilment status.
+- Create a return or cancellation approval workflow.
+- Identify delayed orders and pending deliveries.
+
+#### 10. HR Leave & Workforce Operations Portal
+
+Manage employee records, leave requests, attendance, team availability, and workforce approvals.
+
+Demo moments:
+
+- Create an employee directory and leave management app.
+- Add leave request forms with balance validation.
+- Route leave requests to reporting managers.
+- Display team availability and overlapping leave requests.
+
+## 2. The 15 Copy-Paste MCP Prompts
+
+These prompts are designed as a progressive demo sequence. Start by generating an application, then demonstrate data connectivity, business logic, workflow automation, and follow-up changes.
+
+### Prompt 01 — Generate an Operations Dashboard
+
+Inventory & Warehouse OperationsUse case: Inventory & Warehouse Operations
+
+text
+
+```text
+Build an Inventory Management application for a company
+operating across multiple warehouses.
+
+Create:
+- An inventory overview dashboard
+- Total SKUs, available stock, low-stock items,
+  and pending replenishment KPIs
+- A searchable inventory table
+- Filters for warehouse, product category, and stock status
+- A product detail screen showing stock movement history
+
+Use a clean enterprise UI with responsive layouts.
+Connect the screens to the available inventory data source.
+Use actual data wherever the connected backend supports it.
+```
+
+### Prompt 02 — Build an Approval Workflow
+
+Procurement & Vendor ManagementUse case: Procurement & Vendor Management
+
+text
+
+```text
+Create a purchase requisition workflow.
+
+Employees should be able to submit requests with:
+- Item name and description
+- Quantity and estimated cost
+- Department and business justification
+- Preferred vendor
+
+Add conditional approval rules:
+- Requests below 10,000 require manager approval.
+- Requests between 10,000 and 50,000 require
+  manager and finance approval.
+- Requests above 50,000 require department head approval.
+
+Show the approval status, assigned approver,
+submission date, and decision history.
+
+Create separate views for requesters and approvers.
+```
+
+### Prompt 03 — Create an Inventory Lookup Interface
+
+Inventory & Warehouse OperationsUse case: Inventory & Warehouse Operations
+
+text
+
+```text
+Create an inventory lookup screen.
+
+Allow users to search for products using SKU,
+product name, or barcode.
+
+For each result, display:
+- Product name and SKU
+- Available quantity
+- Reserved quantity
+- Warehouse location
+- Reorder threshold
+
+Add a low-stock indicator and a filter to show
+only products that need replenishment.
+
+Make the lookup fast and easy to use on mobile devices.
+```
+
+### Prompt 04 — Build a Vendor Reconciliation Screen
+
+Procurement & FinanceUse case: Procurement & Finance
+
+text
+
+```text
+Create a Vendor Reconciliation application.
+
+Connect the available vendor, purchase order,
+and invoice data sources.
+
+Build a reconciliation table matching:
+- Vendor invoice number
+- Purchase order number
+- Ordered quantity
+- Invoiced quantity
+- Purchase order amount
+- Invoice amount
+
+Flag discrepancies in quantity, pricing, or missing records.
+
+Add filters for vendor, reconciliation status,
+and invoice date.
+
+Create a detail screen where finance users
+can investigate and update reconciliation status.
+```
+
+### Prompt 05 — Create a Field Inspection App
+
+Field Service & InspectionUse case: Field Service & Inspection
+
+text
+
+```text
+Build a mobile-first Field Inspection application.
+
+Create an inspection form with:
+- Site and equipment details
+- Inspector name
+- Inspection date
+- Checklist items
+- Pass, fail, or not applicable responses
+- Photo attachments
+- Remarks and corrective action
+
+Automatically calculate the inspection result.
+
+If any critical checklist item fails,
+create a high-priority issue and add it to
+the supervisor's review queue.
+
+Create a dashboard showing completed,
+pending, and failed inspections.
+```
+
+### Prompt 06 — Add a New Deal Form with Validation
+
+AI CRM & Sales OperationsUse case: AI CRM & Sales Operations
+
+text
+
+```text
+Add a New Opportunity form to the existing CRM application.
+
+Include:
+- Account name
+- Opportunity name
+- Deal value
+- Expected close date
+- Sales owner
+- Sales stage
+- Probability percentage
+
+Add validation:
+- Deal value must be greater than zero.
+- Expected close date cannot be in the past.
+- Account and sales owner are mandatory.
+
+On submission, save the opportunity
+and refresh the pipeline dashboard.
+```
+
+### Prompt 07 — Find Inactive Deals
+
+AI CRM & Sales OperationsUse case: AI CRM & Sales Operations
+
+text
+
+```text
+Analyze the connected CRM opportunity records.
+
+Find all open opportunities that have had
+no recorded activity for the last 14 days.
+
+Display:
+- Opportunity name
+- Account
+- Deal value
+- Sales owner
+- Current stage
+- Last activity date
+
+Sort the results by deal value, highest first.
+
+Add a follow-up action for each opportunity
+and allow the sales team to record the next action.
+```
+
+### Prompt 08 — Create an Employee Onboarding Workflow
+
+IT Asset & Employee OnboardingUse case: IT Asset & Employee Onboarding
+
+text
+
+```text
+Build an employee onboarding workflow.
+
+When HR creates a new employee record,
+automatically generate onboarding tasks for:
+
+- HR documentation
+- IT account provisioning
+- Laptop allocation
+- Software license assignment
+- Manager orientation
+
+Track each task with an owner, due date,
+and completion status.
+
+Create an onboarding dashboard showing
+employees who are onboarding, completed,
+or delayed.
+
+Link assigned IT assets to the employee record.
+```
+
+### Prompt 09 — Build a Customer 360-Degree Screen
+
+Customer Success & EscalationUse case: Customer Success & Escalation
+
+text
+
+```text
+Create a Customer 360 screen.
+
+For every customer, bring together available data
+from CRM, support tickets, subscription records,
+and customer activity.
+
+Display:
+- Customer profile and account owner
+- Current subscription
+- Open support tickets
+- Previous interactions
+- Renewal date
+- Account health status
+
+Add a customer timeline showing recent activities.
+
+Highlight accounts with open critical tickets
+or renewals approaching within 30 days.
+```
+
+### Prompt 10 — Identify Overloaded Engineers
+
+Project Delivery & Resource ManagementUse case: Project Delivery & Resource Management
+
+text
+
+```text
+Analyze the current project assignments and
+resource allocation records.
+
+Identify engineers who:
+- Are assigned to more than three active projects.
+- Have exceeded their weekly capacity.
+- Have overdue tasks.
+
+Create a resource utilization dashboard
+with engineer name, assigned projects,
+weekly capacity, allocated hours,
+and utilization percentage.
+
+Highlight overloaded resources
+and provide filters by team and project.
+```
+
+### Prompt 11 — Create an Expense Approval Workflow
+
+Finance & Expense ManagementUse case: Finance & Expense Management
+
+text
+
+```text
+Build an Employee Expense Management application.
+
+Allow employees to submit expenses with:
+- Expense category
+- Amount
+- Transaction date
+- Department
+- Business justification
+- Receipt attachment
+
+Add validation for mandatory fields
+and valid expense amounts.
+
+Create an approval workflow based on expense value.
+Managers should be able to approve, reject,
+or request additional information.
+
+Show employees their expense history
+and finance teams a consolidated approval dashboard.
+```
+
+### Prompt 12 — Build an Order Exception Dashboard
+
+Order Management & FulfilmentUse case: Order Management & Fulfilment
+
+text
+
+```text
+Create an Order Exception Management dashboard.
+
+Connect to the available order and fulfilment records.
+
+Identify orders that:
+- Have not shipped within the expected timeframe.
+- Have payment confirmation pending.
+- Have delivery exceptions.
+- Have been cancelled or returned.
+
+Show order ID, customer, order value,
+order date, fulfilment status, and exception reason.
+
+Add filters for order status and date range.
+Create a detail screen for investigating each exception.
+```
+
+### Prompt 13 — Add a Dynamic Approval Rule
+
+Procurement & Vendor ManagementUse case: Procurement & Vendor Management
+
+text
+
+```text
+Update the existing purchase approval workflow.
+
+Add a new condition:
+If the purchase request belongs to the IT department
+and its total value exceeds 25,000,
+require an additional IT head approval.
+
+Keep all existing approval rules unchanged.
+
+Show the approval chain dynamically
+based on department and purchase value.
+
+Add an approval history so users can see
+who approved or rejected each request.
+```
+
+### Prompt 14 — Generate an Operational Performance Dashboard
+
+Project Delivery & OperationsUse case: Project Delivery & Operations
+
+text
+
+```text
+Create an Operations Performance Dashboard
+using the connected project and task records.
+
+Include the following metrics:
+- Total active projects
+- Projects delivered on time
+- Delayed projects
+- Open tasks
+- Completed tasks
+- Average task completion time
+- Team utilization
+
+Add charts for project status,
+task completion trends, and team utilization.
+
+Provide filters for date range,
+department, and project owner.
+
+Ensure that all KPIs and charts
+are calculated from the connected records.
+```
+
+### Prompt 15 — Add a New Feature Through a Follow-Up Prompt
+
+Any Existing Operations ApplicationUse case: Any existing operations application
+
+text
+
+```text
+Extend the existing application with an
+Audit Log module.
+
+Track important user actions, including:
+- Record creation
+- Record updates
+- Approval and rejection
+- Status changes
+- Record deletion, where supported
+
+Capture the user, action, affected record,
+timestamp, and previous and updated values
+where available.
+
+Create an admin-only audit log screen
+with filters for user, action type, and date.
+
+Do not change the existing application screens,
+workflows, or data structures unnecessarily.
+```
+
+## 3. Suggested MCP Demo Sequence
+
+For a live demonstration, I wouldn't run all 15 prompts. I'd select five or six that show increasing levels of capability.
+
+| Sequence | Prompt | What It Demonstrates |
+| --- | --- | --- |
+| 1 | Prompt 01 | App generation from natural language |
+| 2 | Prompt 03 | Data connectivity and search |
+| 3 | Prompt 02 | Business logic and approvals |
+| 4 | Prompt 04 | Multiple data sources and reconciliation |
+| 5 | Prompt 05 | Mobile-friendly operational workflows |
+| 6 | Prompt 15 | Extending an existing app through conversation |
+
+## 4. What the Audience Should See
+
+The central story should be that MCP lets AI coding tools work with a governed application platform, rather than simply generating isolated UI code.
+
+### The Progression to Demonstrate
+
+#### 1. Build
+
+Generate an operational app from a natural-language prompt.
+
+#### 2. Connect
+
+Connect screens to business data, APIs, and backend records.
+
+#### 3. Automate
+
+Add validation, conditional logic, and multi-level approvals.
+
+#### 4. Analyze
+
+Query live business records and generate operational insights.
+
+#### 5. Extend
+
+Add features and modify existing applications through follow-up prompts.
+
+#### 6. Govern
+
+Manage authentication, RBAC, secrets, environments, and audit logs.
+
+## 5. Important Note for the Prompt Pack
+
+These are structured, demo-ready prompts designed around the DronaHQ MCP use cases. They should be validated against the actual tools and available backend connections in the MCP environment before being labelled as tested prompts.
+
+### For Reliable Execution
+
+- Use existing connected data sources wherever possible.
+- Ask the AI coding tool to inspect available MCP tools before generating integrations.
+- Use sample data if a live backend is not configured.
+- Preserve existing application structure when extending an app.
+- Verify that approval conditions, data writes, and role restrictions work before demonstrating them.
+
